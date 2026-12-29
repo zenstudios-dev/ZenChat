@@ -1,0 +1,14 @@
+name: ZenChat
+version: "${version}"
+main: com.zenstudios.zenchat.ZenChatPlugin
+api-version: "1.21"
+description: Modern modular chat management and player presentation plugin for Paper, Purpur, and Folia servers
+authors:
+  - Zen Studios
+dependencies:
+  server:
+    ZenLib:
+      load: BEFORE
+      required: true
+      join-classpath: true
+# folia-supported is intentionally omitted until gameplay features are implemented and verified on Folia.
